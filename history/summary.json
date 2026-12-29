@@ -4,19 +4,20 @@
     "url": "https://sparktoro.com",
     "icon": "https://icons.duckduckgo.com/ip3/sparktoro.com.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.94%",
     "uptimeWeek": "99.93%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 140,
-    "timeDay": 102,
-    "timeWeek": 110,
-    "timeMonth": 145,
-    "timeYear": 140,
+    "time": 139,
+    "timeDay": 72,
+    "timeWeek": 103,
+    "timeMonth": 142,
+    "timeYear": 139,
     "dailyMinutesDown": {
-      "2026-12-26": 7
+      "2026-12-26": 7,
+      "2026-12-29": 1
     }
   },
   {
@@ -24,19 +25,20 @@
     "url": "https://api.sparktoro.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.sparktoro.com.ico",
     "slug": "public-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 239,
-    "timeDay": 173,
-    "timeWeek": 200,
-    "timeMonth": 258,
-    "timeYear": 239,
+    "time": 237,
+    "timeDay": 104,
+    "timeWeek": 183,
+    "timeMonth": 251,
+    "timeYear": 237,
     "dailyMinutesDown": {
-      "2026-12-26": 6
+      "2026-12-26": 6,
+      "2026-12-29": 1
     }
   },
   {
@@ -44,19 +46,20 @@
     "url": "https://mcp.sparktoro.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.sparktoro.com.ico",
     "slug": "mcp-server",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 232,
-    "timeDay": 69,
-    "timeWeek": 168,
-    "timeMonth": 235,
-    "timeYear": 232,
+    "time": 231,
+    "timeDay": 57,
+    "timeWeek": 155,
+    "timeMonth": 229,
+    "timeYear": 231,
     "dailyMinutesDown": {
-      "2026-12-26": 6
+      "2026-12-26": 6,
+      "2026-12-29": 0
     }
   },
   {
@@ -64,20 +67,21 @@
     "url": "https://sparktoro.com/api",
     "icon": "https://icons.duckduckgo.com/ip3/sparktoro.com.ico",
     "slug": "api-docs",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 191,
-    "timeDay": 88,
-    "timeWeek": 170,
-    "timeMonth": 217,
-    "timeYear": 191,
+    "time": 190,
+    "timeDay": 62,
+    "timeWeek": 157,
+    "timeMonth": 211,
+    "timeYear": 190,
     "dailyMinutesDown": {
       "2026-11-08": 7,
-      "2026-12-26": 6
+      "2026-12-26": 6,
+      "2026-12-29": 0
     }
   }
 ]
