@@ -1,7 +1,7 @@
 url: https://api.sparktoro.com/health
-status: down
-code: 403
-responseTime: 45
-lastUpdated: 2026-12-30T21:53:06.122Z
+status: up
+code: 200
+responseTime: 353
+lastUpdated: 2026-12-30T21:59:49.959Z
 startTime: 2026-06-16T05:15:03.299Z
 generator: Upptime <https://github.com/upptime/upptime>
